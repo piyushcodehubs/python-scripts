@@ -19,4 +19,8 @@ app = FastAPI()
 
 @app.get('/matris')
 def matris():
+  """
+  This matris provide the system informations like
+  cpu, ram, disk.
+  """
   return info()
