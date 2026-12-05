@@ -2,3 +2,5 @@ venv/
 .venv/
 .vscode/
 .mypy_cache/
+.requirements.txt/
+.__pycache__/
